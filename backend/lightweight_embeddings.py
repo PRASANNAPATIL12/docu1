@@ -18,8 +18,8 @@ if GEMINI_API_KEY:
 
 class LightweightEmbeddings:
     def __init__(self):
-        self.embedding_model = "models/text-embedding-004"
-        self.embedding_dimension = 768  # Gemini text-embedding-004 dimension
+        self.embedding_model = "models/embedding-001"  # Correct Gemini embedding model
+        self.embedding_dimension = 768  # Gemini embedding-001 dimension
         self.use_gemini = bool(GEMINI_API_KEY)
         print(f"✅ Embeddings initialized: {'Gemini API' if self.use_gemini else 'Fallback mode'}")
     
